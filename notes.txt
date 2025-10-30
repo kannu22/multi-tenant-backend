@@ -1,0 +1,1 @@
+Tenant scoping: user.vendor_id used to filter queries. JWT includes tenant_id and role claims.
